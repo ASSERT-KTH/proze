@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: proze
+repository-code: https://github.com/ASSERT-KTH/proze
+authors:
+- family-names: Tiwari
+  given-names: Deepika
+- family-names: Gamage
+  given-names: Yogya
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: conference-paper
+  title: 'PROZE: Generating Parameterized Unit Tests Informed by Runtime Data'
+  authors:
+  - family-names: Tiwari
+    given-names: Deepika
+  - family-names: Gamage
+    given-names: Yogya
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2024
+  collection-title: Proceedings - 2024 IEEE International Conference on Source Code Analysis and Manipulation, SCAM 2024
+  doi: 10.1109/SCAM63643.2024.00025
+  url: https://arxiv.org/abs/2407.00768
+  identifiers:
+  - type: other
+    value: arXiv:2407.00768
